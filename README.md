@@ -174,3 +174,16 @@ plugs in at `camctl/drivers` (see `drivers/base.py` for the functions Studio nee
 
 
 MIT, see [LICENSE](LICENSE).
+
+## Reporting camera compatibility issues
+
+When opening an issue, please include:
+
+- Camera model and firmware version.
+- Operating system and Python version.
+- Connection method: USB, Wi-Fi, or HDMI capture card.
+- Steps to reproduce the problem.
+- Expected behavior and what actually happened.
+
+Please remove API keys, camera serial numbers, and other personal
+information from logs or screenshots before posting.
